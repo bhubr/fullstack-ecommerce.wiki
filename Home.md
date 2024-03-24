@@ -4,15 +4,15 @@ Welcome to the fullstack-ecommerce wiki!
 - [ ] make sure we get a cart on signin
 - [ ] TOUS LES PRIX en float/decimal
 - [ ] finalize order
-        - [ ] régler le pb des paniers en double
+    - [ ] régler le pb des paniers en double
     - [ ] check products availability before checking out
     - [x] add subTotal, shippingCost to table
-    - **free shipping à partir de 50€**
+    - [x] **free shipping à partir de 50€**
     - [x] check card number and exp date on POST /orders endpoint
-    - [ ] confirm order page
-    - [ ] list of orders
+    - [x] confirm order page
+    - [x] list of orders
     - [ ] decrease products stock
-- sign up
+- [ ] sign up
 - [x] add full name to user
 - [x] add sign out
 - [ ] !! Si on était PAS authentifié !!! et qu'on a commencé à remplir un panier !!!
