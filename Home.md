@@ -14,7 +14,7 @@ Welcome to the fullstack-ecommerce wiki!
 - sign up
 - [x] add full name to user
 - [x] add sign out
-- ![ ] !! Si on était PAS authentifié !!! et qu'on a commencé à remplir un panier !!!
+- [ ] !! Si on était PAS authentifié !!! et qu'on a commencé à remplir un panier !!!
     - [ ] PROTEGER (ou pas) le endpoint PUT /api/cart
 
 
