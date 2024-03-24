@@ -3,7 +3,7 @@ Welcome to the fullstack-ecommerce wiki!
 - [ ] pagination
 - [ ] make sure we get a cart on signin
 - [ ] finalize order
-        - r[ ] égler le pb des paniers en double
+        - [ ] régler le pb des paniers en double
     - [ ] check products availability before checking out
     - [x] add subTotal, shippingCost to table
     - **free shipping à partir de 50€**
