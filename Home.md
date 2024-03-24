@@ -2,6 +2,7 @@ Welcome to the fullstack-ecommerce wiki!
 
 - [ ] pagination
 - [ ] make sure we get a cart on signin
+- [ ] TOUS LES PRIX en float/decimal
 - [ ] finalize order
         - [ ] régler le pb des paniers en double
     - [ ] check products availability before checking out
