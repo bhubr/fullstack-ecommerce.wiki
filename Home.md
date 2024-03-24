@@ -4,6 +4,8 @@ Welcome to the fullstack-ecommerce wiki!
 - [ ] make sure we get a cart on signin
 - [ ] TOUS LES PRIX en float/decimal
 - [ ] finalize order
+    - [ ] source de vérité unique pour le panier => le backend (on a une disparité entre le cart frontend - non réinitialisé - et le cart backend - qui l'est) ce qui fait qu'on a des items dans son panier mais que ça fait une commande vide !
+    - [x] vérif nb items du cart > 0 dans POST /api/orders
     - [ ] régler le pb des paniers en double
     - [ ] check products availability before checking out
     - [x] add subTotal, shippingCost to table
