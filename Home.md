@@ -11,13 +11,14 @@ Welcome to the fullstack-ecommerce wiki!
     - [x] vérif nb items du cart > 0 dans POST /api/orders
     - [ ] régler le pb des paniers en double
     - [ ] check products availability before checking out
+    - [x] decrease stock on order submit
     - [x] add subTotal, shippingCost to table
     - [x] **free shipping à partir de 50€**
     - [x] check card number and exp date on POST /orders endpoint
     - [x] confirm order page
     - [x] list of orders
     - [ ] decrease products stock
-- [ ] sign up
+- [x] sign up
 - [x] add full name to user
 - [x] add sign out
 - [ ] !! Si on était PAS authentifié !!! et qu'on a commencé à remplir un panier !!!
