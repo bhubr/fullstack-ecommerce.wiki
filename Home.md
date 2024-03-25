@@ -28,7 +28,7 @@ Welcome to the fullstack-ecommerce wiki!
 
 - difficulté à cibler les éléments (dropdown etc.)
 - reproductibilité des tests (seed avec stock établi)
-
+- répétition de code (procédure de signup, signin, signout)
 
 ```
 >> query SELECT * FROM cart_product WHERE cartId = 
