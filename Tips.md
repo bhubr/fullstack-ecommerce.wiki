@@ -1,1 +1,2 @@
 - Run specific test: `wdio wdio.conf.js --mochaOpts.grep "Text with spaces"` - [source](https://webdriver.io/docs/organizingsuites/#run-multiple-specific-test-specs)
+- e.g. `npx wdio run ./wdio.conf.ts --mochaOpts.grep "should add items to cart"`
