@@ -1,5 +1,7 @@
 Welcome to the fullstack-ecommerce wiki!
 
+> TIPS PAGE >>> [TIPS](https://github.com/bhubr/fullstack-ecommerce/wiki/Tips)
+
 - [ ] pagination
 - [x] make sure we get a cart on signin
 - [ ] TOUS LES PRIX en float/decimal
