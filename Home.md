@@ -1,11 +1,12 @@
 Welcome to the fullstack-ecommerce wiki!
 
 - [ ] pagination
-- [ ] make sure we get a cart on signin
+- [x] make sure we get a cart on signin
 - [ ] TOUS LES PRIX en float/decimal
+- [ ] envoyer paramètre ordre de tri au backend !!
+- [ ] modale confirmation ajout panier
 - [ ] finalize order
-    - [ ] update state auth context après signin
-    - [ ] envoyer paramètre ordre de tri au backend !!
+    - [x] update state auth context après signin
     - [ ] source de vérité unique pour le panier => le backend (on a une disparité entre le cart frontend - non réinitialisé - et le cart backend - qui l'est) ce qui fait qu'on a des items dans son panier mais que ça fait une commande vide !
     - [x] vérif nb items du cart > 0 dans POST /api/orders
     - [ ] régler le pb des paniers en double
