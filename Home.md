@@ -24,6 +24,11 @@ Welcome to the fullstack-ecommerce wiki!
 - [ ] !! Si on était PAS authentifié !!! et qu'on a commencé à remplir un panier !!!
     - [ ] PROTEGER (ou pas) le endpoint PUT /api/cart
 
+**Issues pour écriture des tests**
+
+- difficulté à cibler les éléments (dropdown etc.)
+- reproductibilité des tests (seed avec stock établi)
+
 
 ```
 >> query SELECT * FROM cart_product WHERE cartId = 
